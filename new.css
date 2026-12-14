@@ -425,3 +425,7 @@ body {
     align-items: flex-start;
     padding-left: 20px;
 }
+@media(max-width: 768px){
+    
+}
+
